@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Pembelajaran E-Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50">
+
+    <nav class="navbar-custom fixed w-full top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-graduation-cap text-2xl text-blue-600"></i>
+                <span class="text-xl font-bold tracking-tighter">EDU-MEDIA</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#pengertian" class="hover:text-blue-600">Pengertian</a>
+                <a href="#elearning" class="hover:text-blue-600">E-Learning</a>
+                <a href="#visual" class="hover:text-blue-600">Materi Visual</a>
+                <a href="#kuis" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Mulai Kuis</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-32 pb-16 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-4">Media Pembelajaran Digital</h1>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">Transformasi pendidikan melalui teknologi e-learning yang interaktif dan mudah diakses.</p>
+        </div>
+    </header>
+
+    <section id="pengertian" class="py-16 container mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <h2 class="text-3xl font-bold mb-6 text-blue-800">Apa itu Media Pembelajaran?</h2>
+                <p class="text-slate-700 leading-relaxed mb-4">
+                    Media pembelajaran adalah segala sesuatu yang dapat digunakan untuk menyalurkan pesan dari pengirim ke penerima sehingga dapat merangsang pikiran, perasaan, perhatian, dan minat serta perhatian siswa sedemikian rupa sehingga proses belajar terjadi.
+                </p>
+                <div class="bg-blue-50 p-4 border-l-4 border-blue-500 italic text-blue-900">
+                    "Media bukan sekadar alat, tapi jembatan pengetahuan."
+                </div>
+            </div>
+            <div class="md:w-1/2">
+                <img src="https://images.unsplash.com/photo-1510070112810-d4e9a46d9e91?auto=format&fit=crop&w=600" class="rounded-2xl shadow-xl" alt="Media Pembelajaran">
+            </div>
+        </div>
+    </section>
+
+    <section id="elearning" class="py-16 bg-blue-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold">Mengenal E-Learning</h2>
+                <div class="w-20 h-1 bg-orange-500 mx-auto mt-4"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6 bg-blue-800 rounded-xl hover:bg-blue-700 transition">
+                    <i class="fas fa-globe text-3xl text-orange-400 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Aksesibilitas</h3>
+                    <p class="text-blue-100 text-sm">Belajar kapan saja dan di mana saja tanpa batasan ruang dan waktu.</p>
+                </div>
+                <div class="p-6 bg-blue-800 rounded-xl hover:bg-blue-700 transition">
+                    <i class="fas fa-mouse-pointer text-3xl text-orange-400 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Interaktivitas</h3>
+                    <p class="text-blue-100 text-sm">Melibatkan siswa melalui simulasi, kuis, dan konten multimedia.</p>
+                </div>
+                <div class="p-6 bg-blue-800 rounded-xl hover:bg-blue-700 transition">
+                    <i class="fas fa-chart-line text-3xl text-orange-400 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Efisiensi</h3>
+                    <p class="text-blue-100 text-sm">Mempercepat distribusi materi dan memudahkan evaluasi hasil belajar secara otomatis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="visual" class="py-20 container mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-10">Materi Visual & Video</h2>
+        <div class="max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl bg-black aspect-video">
+            <iframe class="w-full h-full" src="https://www.youtube.com/watch?v=zOtG5jkZTWM" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <section id="kuis" class="py-20 bg-slate-100">
+        <div class="container mx-auto px-6 max-w-2xl">
+            <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12">
+                <div id="quiz-area">
+                    </div>
+                
+                <div id="result-area" class="hidden text-center">
+                    <div id="score-display" class="text-6xl font-black text-blue-600 mb-4">0</div>
+                    <h3 class="text-2xl font-bold mb-6" id="result-msg">Selesai!</h3>
+                    <button onclick="restartQuiz()" class="bg-slate-900 text-white px-8 py-3 rounded-xl hover:bg-black transition">Coba Lagi</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-white text-center border-t">
+        <p class="text-slate-400">&copy; 2026 Media Pembelajaran Interaktif. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
